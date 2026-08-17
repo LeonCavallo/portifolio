@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130">
+  <defs>
+    <linearGradient id="blue" x1="0" x2="1" y1="1" y2="0">
+      <stop offset="0" stop-color="#087cff"/>
+      <stop offset="1" stop-color="#18d7ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="520" height="130" rx="24" fill="#06101d"/>
+
+  <path d="M28 25h18v51c0 10 4 15 13 15h8V25h18v66c0 11-7 18-20 18H51c-15 0-23-9-23-26z"
+        fill="url(#blue)"/>
+
+  <path d="M101 25h19v66h-19z" fill="#fff"/>
+  <path d="M115 25h27l-20 66H96z" fill="url(#blue)" opacity=".95"/>
+
+  <text x="160" y="60"
+        fill="#ffffff"
+        font-family="Arial, sans-serif"
+        font-size="27"
+        font-weight="800"
+        letter-spacing="1">
+    LEONARDO JORDÃO
+  </text>
+
+  <text x="161" y="88"
+        fill="#7189a5"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        letter-spacing="2">
+    WEB · MARKETING · RESULTADOS
+  </text>
+</svg>
